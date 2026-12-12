@@ -1,0 +1,64 @@
+Perioperative – Downtime Workflow
+
+1. Perioperative Leadership / IT Department
+Identifies or receives notification of an EHR or system outage.
+Determines whether the outage meets the facility's downtime activation criteria.
+Notifies affected clinical departments.
+Communicates the expected downtime process and available resources.
+Coordinates with IT to assess the system interruption.
+Provides updates regarding system availability and restoration.
+
+2. Perioperative Charge Nurse
+Receives downtime notification.
+Activates the department downtime workflow according to facility policy.
+Obtains the appropriate downtime documentation forms and supplies.
+Communicates downtime procedures to the Perioperative Team.
+Ensures appropriate patient identification and documentation processes remain in place.
+Coordinates with Registration, Pharmacy, Laboratory, and other supporting departments.
+
+3. Registration / Medical Support Assistant
+Uses the approved downtime registration process.
+Verifies patient identity using available approved identifiers.
+Creates or maintains the required temporary downtime documentation.
+Coordinates encounter tracking with the appropriate departments.
+Maintains documentation needed to reconcile registration activities after system restoration.
+
+4. Surgeon / Anesthesia Provider
+Continues clinical evaluation and care according to facility downtime procedures.
+Uses approved paper order forms or alternative processes when required.
+Documents assessments, procedures, medications, and clinical decisions on approved downtime forms.
+Communicates orders directly to the responsible clinical personnel.
+Ensures applicable documentation is signed and dated.
+
+5. Perioperative Nurse (RN)
+Uses approved downtime nursing documentation forms.
+Documents patient assessments, vital signs, interventions, and handoffs.
+Maintains medication administration documentation using the approved downtime MAR.
+Documents specimen collection, implants, surgical counts, and other required procedural information.
+Ensures applicable Provider orders are documented and verified according to downtime policy.
+Maintains the required patient and encounter identification on all downtime documentation.
+
+6. Pharmacy / Laboratory / Supporting Departments
+Follow the approved downtime processes for receiving and processing orders.
+Maintain appropriate documentation of medications, specimens, and services provided.
+Communicate results and order-related information directly to the responsible clinical personnel.
+Retain applicable downtime records for reconciliation after system restoration.
+
+7. Perioperative Charge Nurse / Department Leadership
+Decision: Has the EHR and associated clinical systems been restored?
+If yes, receives notification from IT and coordinates the department's return to normal workflow.
+If no, continues downtime procedures and communicates ongoing operational needs to department leadership.
+
+8. Perioperative Nurse / Provider / Medical Support Assistant
+Reviews downtime documentation for completeness.
+Enters applicable information into the EHR after system restoration.
+Reconciles medication administration records, orders, procedure documentation, and patient location information.
+Ensures applicable documentation is associated with the correct patient and encounter.
+Identifies duplicate, incomplete, or conflicting documentation for resolution.
+Completes any required downtime reconciliation attestations.
+
+9. Perioperative Charge Nurse
+Confirms required downtime documentation has been reconciled.
+Identifies any outstanding records or unresolved discrepancies.
+Coordinates completion with the responsible clinical personnel.
+Communicates completion of the downtime reconciliation process to department leadership.

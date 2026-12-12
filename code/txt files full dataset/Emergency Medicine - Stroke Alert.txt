@@ -1,0 +1,51 @@
+Emergency Medicine – Stroke Alert and Neurology Consultation Workflow
+
+1. Emergency Department Provider
+Identifies the need for a Stroke Alert workflow.
+Initiates the designated Stroke Alert documentation process.
+Places applicable diagnostic and specialty consultation orders.
+Notifies the Neurology Team and designated diagnostic departments.
+Updates the patient's status on the Emergency Department Tracking Board.
+Documents the initial evaluation and applicable workflow notifications.
+
+2. Emergency Department Nurse (RN)
+Reviews the Stroke Alert status and associated encounter documentation.
+Confirms applicable orders are associated with the correct encounter.
+Completes designated nursing documentation.
+Coordinates communication with the Neurology and Diagnostic Imaging Teams.
+Updates the patient's workflow status.
+Documents applicable handoff and communication activities.
+
+3. Neurology Provider
+Receives the consultation request.
+Reviews available Emergency Department documentation.
+Completes the designated Neurology evaluation documentation.
+Reviews available diagnostic information.
+Documents applicable recommendations.
+Communicates the evaluation outcome to the Emergency Department Provider.
+
+4. Diagnostic Imaging Department
+Receives applicable diagnostic orders.
+Reviews the order and associated encounter information.
+Completes the designated imaging workflow.
+Documents testing completion.
+Makes applicable results available in the EHR.
+Notifies the Emergency Department Team of result availability.
+
+5. Emergency Department Provider
+Reviews diagnostic results and Neurology documentation.
+Updates the patient care plan.
+Completes applicable Provider documentation.
+Determines the next encounter workflow.
+Communicates disposition plans to the assigned Nurse.
+
+6. Emergency Department Nurse (RN)
+Reviews updated Provider documentation.
+Confirms outstanding orders and documentation are addressed.
+Coordinates the applicable handoff.
+Updates the Tracking Board and patient location.
+
+7. Emergency Department Provider / Neurology Provider
+Decision: Has the Neurology evaluation been completed?
+If yes: Provider documents the consultation outcome and proceeds with the applicable disposition workflow.
+If no: Consultation status remains pending, and outstanding documentation is routed to the responsible team.

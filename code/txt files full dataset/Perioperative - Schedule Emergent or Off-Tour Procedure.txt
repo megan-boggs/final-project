@@ -1,0 +1,37 @@
+Schedule Emergent or Off-Tour Procedure/Surgery
+1. Login to Schapptbook from the Citrix storefront.
+2. Click the Appointment tab.
+3. Click the "…" to open appointment type help window.
+Appointment Type Help window will pop up.
+4. Scroll down to find Surgery Rapid.
+5. Click OK.
+6. Enter surgery/procedure location into Appointment location field.
+NOTE: MAD Main OR is Madison's Operating Room. Indianapolis is used in this example.
+7. Click the "…" to open the Person Search window.
+Person Search window will pop up.
+8. Enter Veteran's identifiers into Person Search field(s) and click Search.
+NOTE: Use multiple search fields to narrow down search results.
+9. Confirm the correct Veteran is selected. Click OK.
+10. Verify all required appointment details are complete.
+11. Click Move arrow and the Appointment Attributes window will pop up.
+12. Type procedure name into the Search bar. Click enter on your keyboard to search.
+13. Double-click on the correct surgery.
+Menu will open on the right side of the screen to populate additional details.
+14. Complete required details and click OK.
+Required Details:
+Procedure Duration
+Requested Start Date and Time
+Laterality
+Primary Procedure
+CPT code
+NOTE: CPT code dropdown menu will pull in related codes to choose from based on procedure name.
+15. Appointment Attributes window closes and open books are shown on the Work in progress window.
+16. Ensure correct date is selected on calendar.
+17. Click and drag Resource List open book into desired time slot.
+18. All books are now closed, indicating there are no conflicts.
+19. Click Confirm.
+20. Confirmation window pops up. Verify information was entered correctly and click OK.
+21. Encounter Selection window opens.
+Select the encounter that matches the patient's current location (e.g., Emergency Department, inpatient unit) and click OK.
+22. Encounter window closes and the procedure band will turn dark blue to indicate it is in Confirmed status.
+NOTE: Hover cursor over the patient's name to see a quick view of the details and the confirmed status.

@@ -1,0 +1,46 @@
+Perioperative – Postoperative Complication
+
+1. PACU Nurse / Perioperative Nurse (RN)
+Identifies a change in the patient's condition or a suspected postoperative complication.
+Performs the appropriate nursing assessment.
+Documents relevant findings, including vital signs and patient symptoms.
+Immediately communicates significant concerns to the responsible Provider.
+Initiates the appropriate emergency response process when indicated.
+Documents interventions and patient response in the EHR.
+
+2. Anesthesia Provider / Surgeon
+Evaluates the patient and reviews the reported clinical findings.
+Determines the appropriate clinical management plan.
+Places additional medication, laboratory, diagnostic, or treatment orders.
+Communicates the plan to the Perioperative Team.
+Documents the assessment, clinical findings, and interventions.
+
+3. Perioperative Nurse (RN)
+Implements Provider orders within nursing scope.
+Coordinates additional clinical resources when required.
+Administers ordered medications and treatments.
+Continues monitoring and documents the patient's response.
+Updates the Provider regarding changes in patient condition.
+
+4. Provider / Perioperative Nurse
+Decision: Does the patient require escalation to a higher level of care?
+If yes, coordinates the appropriate emergency response, additional monitoring, or transfer to the designated level of care.
+If no, continues treatment and monitoring according to the established care plan.
+
+5. Perioperative Charge Nurse
+Coordinates staffing and additional clinical resources.
+Notifies appropriate department leadership when indicated.
+Coordinates transfer arrangements when a higher level of care is required.
+Ensures required safety reporting is initiated.
+
+6. Receiving Unit / ICU Nurse (if applicable)
+Receives the patient and completes the clinical handoff.
+Reviews the postoperative complication, interventions, medications, and outstanding orders.
+Confirms receipt of the patient.
+Continues monitoring and care according to Provider orders.
+
+7. Perioperative Nurse (RN)
+Completes required postoperative documentation.
+Documents Provider notifications and clinical interventions.
+Completes an occurrence or safety report when required.
+Ensures the complication and ongoing care requirements are communicated during handoff.

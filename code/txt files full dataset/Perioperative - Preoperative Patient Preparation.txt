@@ -1,0 +1,44 @@
+Perioperative – Preoperative Patient Preparation
+
+1. Scheduling / Registration
+Confirms the scheduled procedure and associated appointment.
+Verifies the patient is registered in the appropriate encounter.
+Confirms the procedure is associated with the correct Surgeon and procedural location.
+Reviews outstanding registration requirements.
+Coordinates any required preoperative documentation.
+
+2. Preoperative Nurse (RN)
+Verifies patient identity using approved patient identifiers.
+Confirms the planned procedure and surgical site with the patient and applicable documentation.
+Reviews allergies, medical history, and medication reconciliation.
+Completes the preoperative nursing assessment.
+Obtains and documents vital signs.
+Reviews required laboratory results and diagnostic testing.
+Confirms required consent documentation is available.
+Documents preoperative readiness in the designated EHR section.
+
+3. Provider / Surgeon
+Reviews the patient's medical history and current condition.
+Confirms the planned procedure and surgical site.
+Reviews required testing and diagnostic results.
+Addresses outstanding clinical concerns.
+Completes the required history and physical documentation or updates it according to facility policy.
+Places any additional preoperative orders.
+
+4. Anesthesia Provider
+Reviews the patient's medical history, allergies, and medication list.
+Completes the pre-anesthesia evaluation.
+Reviews relevant laboratory results and diagnostic testing.
+Determines the appropriate anesthesia plan.
+Documents anesthesia assessment and any additional requirements.
+
+5. Preoperative Nurse (RN)
+Confirms required preoperative tasks are complete.
+Ensures ordered medications and treatments are addressed.
+Completes any required patient education.
+Confirms belongings and personal items are handled according to facility policy.
+Communicates outstanding concerns to the appropriate Provider.
+
+Decision: Is the patient ready to proceed to the procedural area?
+If yes, completes the handoff to the receiving Perioperative Team.
+If no, notifies the responsible Provider and coordinates resolution of outstanding requirements.

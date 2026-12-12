@@ -1,0 +1,49 @@
+Perioperative – PACU Admission
+
+1. Anesthesia Provider / Perioperative Nurse
+Determines the patient is appropriate for transfer to PACU.
+Coordinates the transfer with PACU personnel.
+Provides a clinical handoff, including:
+Procedure performed.
+Anesthesia type and relevant events.
+Medications administered.
+IV access and fluids.
+Allergies and relevant medical history.
+Estimated blood loss, if applicable.
+Specimens, implants, drains, and other applicable procedural details.
+Outstanding orders and ongoing care requirements.
+Communicates any complications or concerns.
+
+2. PACU Nurse (RN)
+Receives the patient from the Perioperative Team.
+Verifies patient identity.
+Completes the required handoff with the Anesthesia Provider and Perioperative Nurse.
+Confirms the patient's current condition and immediate care requirements.
+Completes the PACU admission assessment.
+Obtains and documents initial vital signs.
+Reviews active postoperative orders.
+Confirms applicable medication and allergy information.
+Documents patient arrival and admission to PACU in the designated EHR section.
+
+3. Anesthesia Provider
+Places or verifies postoperative orders.
+Completes required anesthesia documentation.
+Provides additional instructions for recovery monitoring and management.
+Remains available for clinical concerns according to facility policy.
+
+4. PACU Nurse (RN)
+Initiates postoperative monitoring.
+Administers medications and treatments according to active orders.
+Documents assessments, interventions, and patient response.
+Reviews outstanding laboratory and diagnostic orders.
+Communicates significant changes in patient condition to the responsible Provider.
+
+Decision: Does the patient require additional intervention or an escalation of care?
+If yes, notifies the responsible Provider and initiates the appropriate clinical response.
+If no, continues routine PACU monitoring and recovery documentation.
+
+5. PACU Nurse / Anesthesia Provider
+Reviews the patient's recovery progress.
+Determines whether additional monitoring or intervention is required.
+Documents relevant assessments and clinical decisions.
+Updates orders when necessary.

@@ -1,0 +1,54 @@
+Perioperative – Operating Room Implants
+
+1. Surgeon / Provider
+Identifies the need for an implant as part of the planned surgical procedure.
+Specifies the requested implant type and applicable product requirements.
+Places the appropriate implant or supply orders, as supported by facility workflow.
+Communicates special implant requirements to the Perioperative Team.
+Documents the intended implant and relevant surgical details in the operative plan.
+
+2. Materials Management / Supply Chain
+Reviews implant availability and coordinates procurement as necessary.
+Confirms the requested implant is available for the scheduled procedure.
+Coordinates with the vendor when specialized implants or instrumentation are required.
+Provides implant inventory information to the Perioperative Team.
+Maintains applicable inventory and receiving documentation.
+
+3. Perioperative Nurse (RN)
+Reviews the planned procedure and anticipated implant requirements.
+Confirms the appropriate implant and associated instrumentation are available.
+Verifies implant packaging integrity, expiration information, and required identification details according to facility policy.
+Confirms the implant is appropriate for the planned procedure in coordination with the Surgeon.
+Documents implant information in the designated EHR implant documentation section.
+Records applicable manufacturer, product description, catalog number, lot number, serial number, and unique device identifier (UDI), when required.
+Ensures the implant record is associated with the correct patient and operative encounter.
+
+4. Surgeon / Perioperative Nurse
+Confirms the implant selected for use during the procedure.
+Verifies the implant information before implantation according to facility policy.
+Documents the implant actually used in the operative record.
+Communicates any changes from the originally planned implant.
+Decision: Was the planned implant used?
+If yes, confirms the implant documentation matches the product used.
+If no, updates the implant documentation to reflect the actual product used and addresses any unused implant inventory.
+
+5. Perioperative Nurse (RN)
+Completes implant documentation in the EHR.
+Enters all required implant identifiers and associated product details.
+Records implant location and anatomical placement, as applicable.
+Documents the quantity used.
+Records any unused, opened, wasted, or returned implant materials according to facility policy.
+Ensures required implant tracking labels or documentation are retained in the appropriate location.
+Completes any required implant-related charge capture documentation.
+
+6. Materials Management / Supply Chain
+Reconciles implant inventory following the procedure.
+Reviews implant usage documentation against inventory records.
+Processes applicable returns, replenishment, and vendor documentation.
+Coordinates resolution of any inventory discrepancies with the Perioperative Team.
+
+7. Surgeon / Perioperative Nurse
+Reviews the operative documentation for completeness.
+Confirms the final implant record accurately reflects the products used.
+Ensures any implant-related complications or deviations are documented.
+Completes outstanding implant documentation before finalizing the operative record, as required by facility workflow.

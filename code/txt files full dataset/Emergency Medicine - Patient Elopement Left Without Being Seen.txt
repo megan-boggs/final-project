@@ -1,0 +1,48 @@
+Emergency Medicine – Patient Elopement / Left Without Being Seen
+
+1. Emergency Department Registration / Front Desk
+Receives patient arrival information.
+Creates or locates the Emergency Department encounter.
+Updates the patient's arrival status on the Tracking Board.
+Identifies patients with incomplete encounter disposition documentation.
+Communicates applicable registration status discrepancies to the Emergency Department team.
+
+2. Emergency Department Nurse (RN)
+Identifies a patient who is no longer present in the designated care area.
+Reviews the patient's current encounter status.
+Communicates the status discrepancy to the Emergency Department Provider.
+Documents applicable observations and communication activities.
+Updates the designated patient status field according to the fictional workflow.
+
+3. Emergency Department Provider
+Reviews the available encounter documentation.
+Determines the appropriate encounter disposition category.
+Completes the applicable Provider documentation.
+Documents the disposition decision.
+Communicates any outstanding documentation requirements to the assigned Nurse.
+
+4. Emergency Department Charge Nurse
+Reviews the patient status discrepancy.
+Confirms applicable documentation has been routed to the responsible team.
+Coordinates completion of outstanding nursing workflow tasks.
+Updates the Tracking Board status as appropriate.
+
+5. Emergency Department Nurse (RN)
+Completes applicable nursing documentation.
+Documents relevant communication with the Provider.
+Reviews outstanding orders and assigned tasks.
+Updates the encounter documentation to reflect the designated disposition workflow.
+
+6. Registration / Health Information Management
+Reviews the encounter status.
+Confirms the designated disposition category is recorded.
+Updates applicable registration and encounter fields.
+Routes the completed encounter to the appropriate documentation review workflow.
+
+7. Emergency Department Provider / Nurse
+Decision: Was the patient evaluated by a Provider?
+If yes: Provider completes the applicable encounter documentation and disposition.
+If no: The designated "Left Without Being Seen" documentation workflow is completed.
+Decision: Is the encounter documentation complete?
+If yes: Encounter proceeds to finalization.
+If no: Outstanding documentation is routed to the responsible team member.

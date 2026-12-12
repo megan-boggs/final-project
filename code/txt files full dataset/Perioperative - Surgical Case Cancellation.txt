@@ -1,0 +1,46 @@
+Perioperative - Surgical Case Cancellation
+
+1. Surgeon / Ordering Provider
+Determines the need to cancel or postpone the scheduled procedure.
+Communicates the cancellation decision to the Perioperative Team.
+Documents the reason for cancellation.
+Enters or initiates the appropriate cancellation order or documentation, according to facility workflow.
+Determines whether additional evaluation, testing, or follow-up is required.
+Communicates the revised treatment plan to the patient.
+
+2. Anesthesia Provider (if applicable)
+Reviews any anesthesia-related concerns contributing to the cancellation.
+Documents relevant assessment findings and the reason for cancellation.
+Communicates additional recommendations to the Surgeon and Perioperative Nurse.
+Completes required anesthesia documentation.
+
+3. Perioperative Nurse (RN)
+Receives notification of the cancellation.
+Confirms the procedure will not proceed.
+Notifies appropriate Perioperative personnel.
+Documents the cancellation and reason in the designated EHR section.
+Reviews medications, treatments, and preoperative interventions already completed.
+Documents any medication or treatment changes as directed by the Provider.
+Communicates the cancellation to the patient and family, as appropriate.
+Documents patient education and instructions.
+
+4. Scheduling / Registration
+Receives the cancellation notification.
+Updates the surgical schedule.
+Removes or changes the scheduled procedure status according to facility workflow.
+Coordinates rescheduling when requested by the Provider.
+Updates applicable registration information.
+Ensures the cancellation is associated with the correct encounter.
+
+5. Perioperative Nurse / Provider
+Decision: Does the patient require additional evaluation or treatment before leaving the facility?
+If yes, coordinates the appropriate clinical services and documentation.
+If no, proceeds with the appropriate discharge or disposition workflow.
+Ensures any outstanding orders are addressed.
+Completes applicable discharge instructions and follow-up information.
+
+6. Perioperative Nurse / Medical Support Assistant
+Coordinates patient departure or transfer.
+Completes the appropriate encounter disposition documentation.
+Ensures the cancellation reason is recorded.
+Confirms any required follow-up or rescheduling information is communicated.

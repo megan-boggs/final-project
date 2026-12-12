@@ -1,0 +1,44 @@
+Emergency Medicine – Respiratory Therapy Consultation and Treatment Documentation
+
+1. Emergency Department Provider
+Determines whether Respiratory Therapy involvement is required.
+Places the applicable Respiratory Therapy order.
+Documents the reason for consultation or requested service.
+Completes associated Provider documentation.
+Notifies the Respiratory Therapy Department.
+Updates the patient's encounter status.
+
+2. Emergency Department Nurse (RN)
+Reviews the Respiratory Therapy order.
+Confirms the order is associated with the correct encounter.
+Coordinates communication with Respiratory Therapy.
+Reviews outstanding documentation and task assignments.
+Updates applicable order statuses.
+Notifies the Provider when Respiratory Therapy documentation is available.
+
+3. Respiratory Therapist
+Receives the Respiratory Therapy order.
+Reviews available encounter documentation.
+Completes the designated Respiratory Therapy assessment.
+Documents applicable services and associated workflow activities.
+Updates the Respiratory Therapy order status.
+Communicates applicable findings and documentation to the Emergency Department Provider and Nurse.
+
+4. Emergency Department Provider
+Reviews Respiratory Therapy documentation.
+Reviews applicable encounter information.
+Determines whether additional Respiratory Therapy involvement is required.
+Updates the patient care plan.
+Completes applicable Provider documentation.
+
+5. Emergency Department Nurse (RN)
+Reviews updated Provider and Respiratory Therapy documentation.
+Confirms applicable orders have been addressed.
+Updates the patient's Tracking Board status.
+Completes designated nursing documentation.
+Communicates relevant information during handoff.
+
+6. Emergency Department Provider / Respiratory Therapist
+Decision: Is additional Respiratory Therapy involvement required?
+If yes: Provider places or updates the applicable order, and Respiratory Therapy coordinates additional documentation.
+If no: Respiratory Therapy completes the designated documentation and updates the order status.

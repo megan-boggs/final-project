@@ -1,0 +1,51 @@
+Emergency Medicine – Behavioral Health Evaluation and Placement
+
+1. Emergency Department Provider
+Identifies the need for a Behavioral Health evaluation.
+Places the appropriate Behavioral Health Consult order in the Emergency Department encounter.
+Completes the initial Provider documentation.
+Communicates the consultation request to the Behavioral Health Team.
+Updates the patient status on the Tracking Board.
+
+2. Emergency Department Nurse (RN)
+Reviews the Behavioral Health Consult order.
+Confirms the order is associated with the correct encounter.
+Completes applicable nursing documentation.
+Coordinates communication with the Behavioral Health Team.
+Updates the consultation status in the EHR.
+Notifies the Provider when the consultation is available for review.
+
+3. Behavioral Health Clinician
+Receives the consultation request.
+Reviews available Emergency Department documentation.
+Completes the designated Behavioral Health evaluation documentation.
+Records applicable recommendations and disposition considerations.
+Communicates evaluation findings to the Emergency Department Provider.
+Updates the consultation status to "Evaluation Complete."
+
+4. Emergency Department Provider
+Reviews the Behavioral Health evaluation.
+Discusses applicable recommendations with the Behavioral Health Clinician.
+Updates the patient care plan.
+Documents the disposition decision.
+Coordinates additional consultation or placement activities when indicated.
+
+5. Behavioral Health Placement / Case Management
+Receives the documented placement request.
+Reviews applicable placement information.
+Coordinates communication with potential receiving facilities or services.
+Documents placement coordination activities.
+Updates the placement status in the designated EHR section.
+Communicates placement updates to the Emergency Department team.
+
+6. Emergency Department Nurse (RN)
+Reviews updated Provider documentation.
+Confirms applicable Behavioral Health documentation is available.
+Coordinates outstanding documentation and handoff requirements.
+Updates the patient status on the Tracking Board.
+Provides handoff to the receiving department or designated care team.
+
+7. Emergency Department Provider / Behavioral Health Team
+Decision: Has a final disposition been established?
+If yes: Provider documents the disposition and initiates the applicable discharge, admission, or transfer workflow.
+If no: Patient remains in the designated Emergency Department workflow while placement or additional evaluation activities continue.

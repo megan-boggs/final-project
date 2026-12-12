@@ -1,0 +1,46 @@
+Perioperative – Preoperative Holding
+
+1. Preoperative Nurse (RN)
+Receives the patient into the preoperative holding area.
+Verifies patient identity using approved identifiers.
+Confirms the scheduled procedure and surgical site.
+Reviews medical history, allergies, medications, and current health status.
+Completes the required preoperative nursing assessment.
+Obtains and documents vital signs.
+Confirms required consent and surgical site marking documentation.
+Reviews outstanding laboratory and diagnostic results.
+Documents preoperative preparation in the designated EHR section.
+
+2. Surgeon / Procedural Provider
+Reviews the planned procedure and relevant clinical information.
+Confirms the surgical site and procedure.
+Addresses outstanding patient questions.
+Completes any required pre-procedure evaluation.
+Updates orders or documentation as necessary.
+
+3. Anesthesia Provider
+Reviews the pre-anesthesia assessment.
+Confirms the planned anesthesia approach.
+Reviews applicable medications, allergies, and testing.
+Completes any required additional evaluation.
+Places applicable medication and anesthesia orders.
+Documents the pre-anesthesia assessment.
+
+4. Preoperative Nurse (RN)
+Administers ordered preoperative medications according to facility policy.
+Documents medication administration in the MAR.
+Confirms required IV access and other preoperative interventions are completed.
+Ensures personal belongings are secured according to facility policy.
+Coordinates any required equipment or specialty supplies.
+
+5. Preoperative Nurse / Anesthesia Provider
+Decision: Is the patient cleared to leave the preoperative holding area?
+If yes, completes the handoff to the Circulating Nurse or receiving procedural personnel.
+If no, notifies the responsible Provider and coordinates additional evaluation or intervention.
+
+6. Circulating Nurse (RN)
+Receives the patient from the Preoperative Nurse.
+Completes the required handoff.
+Confirms patient identity, planned procedure, and surgical site.
+Reviews relevant preoperative documentation.
+Documents patient arrival in the procedural area.

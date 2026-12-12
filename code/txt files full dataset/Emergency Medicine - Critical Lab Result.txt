@@ -1,0 +1,18 @@
+Emergency Medicine - Critical Lab Results
+This workflow describes how a critical lab result is communicated and acted upon for a Patient in the ED/Urgent Care setting.
+
+Laboratory Department
+Patient has a critical lab result.
+Follows hospital policy notification process — if applicable, the lab calls the ED/UC to notify the RN or Provider of the critical result.
+Decision: Is a provider available?
+If yes, routes directly to the ED/UC Provider.
+If no, routes to the ED/UC Nurse.
+
+ED/UC Provider (if available)
+Reviews the result(s) under the Lab column — the Lab icon and result display in red to indicate criticality.
+Marks the result(s) as reviewed and orders any additional tests, if applicable.
+
+ED/UC Nurse (if provider is not available)
+Reviews the result(s) under the Lab column — the Lab Vial icon and result display in red to indicate criticality.
+Follows policy for provider notification and intervention.
+Documents the provider notification in iView.

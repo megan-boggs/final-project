@@ -1,0 +1,71 @@
+Perioperative – Malignant Hyperthermia
+
+1. Anesthesia Provider
+Recognizes and identifies a suspected malignant hyperthermia event.
+Announces the MH emergency and activates the facility's emergency response process.
+Directs immediate clinical management according to the facility's approved Malignant Hyperthermia Protocol.
+Communicates the emergency to the Surgeon, Perioperative Nurse, and other necessary personnel.
+Ensures the appropriate clinical orders are entered into the EHR, as circumstances permit.
+Documents the event, clinical findings, interventions, medications, and patient response.
+
+2. Perioperative Nurse (RN)
+Acknowledges the MH emergency and assists with activation of the facility response process.
+Notifies the appropriate personnel and coordinates additional nursing support.
+Retrieves the designated MH emergency cart and associated supplies.
+Assists the Anesthesia Provider with medication preparation and administration according to the approved MH protocol.
+Documents nursing interventions, medication administration, and relevant event information in the EHR.
+Coordinates with additional personnel to ensure necessary supplies and equipment remain available.
+Ensures all event-related documentation is associated with the correct perioperative encounter.
+
+3. MH Response Team / Additional Nursing Personnel
+Responds to the emergency notification.
+Assists with obtaining and preparing required emergency medications and supplies.
+Coordinates with Pharmacy regarding medication availability and additional supply requirements.
+Assists with laboratory specimen collection and transport as directed by the clinical team.
+Maintains communication with the Anesthesia Provider and Perioperative Nurse.
+Documents assigned responsibilities and activities according to facility policy.
+
+4. Pharmacy
+Receives notification of the MH emergency.
+Coordinates availability and delivery of medications required by the facility's MH protocol.
+Assists with medication-related questions and emergency supply needs.
+Provides additional medication supplies when requested.
+Reviews medication orders and administration documentation as appropriate.
+Coordinates medication replenishment following the event.
+
+5. Laboratory / Blood Bank
+Receives and processes laboratory orders associated with the MH event.
+Coordinates specimen handling and prioritization according to facility policy.
+Communicates critical laboratory results directly to the responsible clinical Provider.
+Documents specimen receipt and processing in the laboratory system.
+Coordinates any additional testing requested by the clinical team.
+
+6. Anesthesia Provider / Surgeon
+Continues management of the MH event according to the approved facility protocol and established clinical guidance.
+Determines whether the procedure should be discontinued or modified based on the patient's condition.
+Determines the appropriate post-event level of care and disposition.
+Communicates the patient's condition and required ongoing monitoring to the receiving care team.
+Completes the required event documentation and operative/procedure documentation.
+Places any additional medication, laboratory, diagnostic, or monitoring orders required for ongoing care.
+
+7. Perioperative Nurse (RN)
+Completes the required nursing documentation associated with the emergency.
+Ensures medication administration records accurately reflect medications administered during the event.
+Confirms laboratory specimens and outstanding orders have been appropriately addressed.
+Completes the nursing handoff to the receiving unit.
+Communicates the MH event, interventions performed, outstanding orders, and ongoing care requirements.
+Ensures the MH event is clearly documented in the patient's medical record.
+
+8. Receiving Unit / ICU Nurse
+Receives the patient from the perioperative team.
+Completes a clinical handoff with the Anesthesia Provider and Perioperative Nurse.
+Reviews the patient's condition, MH event documentation, medications administered, laboratory results, and outstanding orders.
+Assumes ongoing monitoring and care according to the Provider's orders and facility protocol.
+Completes the appropriate patient admission or transfer documentation.
+
+9. Perioperative Nurse / Anesthesia Provider
+Ensures the MH event is documented in the appropriate EHR location.
+Completes any required event reporting or safety documentation.
+Coordinates completion of outstanding orders and documentation.
+Ensures the MH emergency cart and associated supplies are replenished following the event.
+Coordinates any required equipment review, maintenance, or preparation before subsequent use.

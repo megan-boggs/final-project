@@ -1,0 +1,32 @@
+Perioperative – Specimen Collection
+
+Purpose: Defines the coordinated process for collecting, identifying, documenting, and transporting specimens obtained during a perioperative encounter, including provider orders, nursing responsibilities, specimen labeling, laboratory coordination, and confirmation of specimen receipt.
+
+1. Provider / Surgeon
+	•	Identifies the need for specimen collection.
+	•	Places the appropriate laboratory/pathology order(s), including specimen source, collection details, and any special handling instructions.
+	•	Confirms the order is associated with the correct patient and perioperative encounter.
+	•	Communicates any special testing requirements to the Perioperative Nurse.
+	•	Documents specimen collection details in the operative or procedure documentation, as applicable.
+2. Perioperative Nurse (RN)
+	•	Reviews the active specimen orders and confirms the requested specimens.
+	•	Verifies patient identity using approved patient identifiers.
+	•	Coordinates specimen collection with the Surgeon and other clinical personnel.
+	•	Receives the specimen and ensures it is handled according to the applicable laboratory requirements.
+	•	Labels the specimen in accordance with facility policy, including patient identifiers, specimen source, and other required information.
+	•	Confirms the specimen label matches the corresponding order.
+	•	Documents specimen collection in the designated EHR documentation section.
+	•	Ensures any required collection time, collector information, and specimen-specific details are recorded.
+
+3. Provider / Surgeon and Perioperative Nurse
+	•	Confirms the specimen collected matches the intended specimen and order.
+	•	Decision: Does the specimen require special handling or processing?
+	•	If yes, follows the applicable laboratory instructions and coordinates directly with the receiving department.
+	•	If no, proceeds with standard specimen handling and transport.
+	•	Resolves any discrepancies between the specimen, order, and documentation before the specimen leaves the designated collection area.
+
+4. Perioperative Support Personnel / Specimen Transport
+	•	Receives the properly labeled specimen for transport, as permitted by facility policy.
+	•	Confirms the specimen is packaged and secured appropriately.
+	•	Transports the specimen to the designated laboratory or pathology department.
+	•	Obtains confirmation of receipt when required by the specimen tracking process.
