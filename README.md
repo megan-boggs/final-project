@@ -1,6 +1,6 @@
 # final-project
 
-The purpose of this project is to create a system that provides quick answer to a user's question. The answer will cite the document that includes the response and the top five most similar responses to the question will be answered. The dataset is a collection of fabricated workflows related to perioperative and emergency medicine [NOTE: these files should not be used in an actual clinical setting and are for project purposes only!]
+The purpose of this project is to create a system that provides quick answers to a user's question. The answer will cite the document that includes the response and the top five most similar responses to the question will be answered. The dataset is a collection of fabricated workflows related to perioperative and emergency medicine [NOTE: these files should not be used in an actual clinical setting and are for project purposes only!]
 
 Step 1: Import the code into your Jupyter notebook.
 
