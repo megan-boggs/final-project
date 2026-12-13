@@ -1,0 +1,31 @@
+Perioperative - Phase II Recovery and PostProcedure
+
+Purpose: Defines how the Phase II/PostProcedure Nurse receives, monitors, and discharges a patient from post-anesthesia recovery unit (PACU), from patient identification through finalizing the chart for billing review.
+Overall Flow
+
+1. Patient Identification & Intake
+Nurse finds the patient in Case Selection and validates the FIN (financial identification number) matches the wristband.
+Opens the patient's chart and charts the "In PostOp" time.
+Transfers the patient to the appropriate Phase II/PostProcedure bay; the Perioperative Tracking Board updates automatically.
+
+2. Setup & Monitoring
+Associates the Phase II/PostProcedure monitor to the patient's chart — then auto-populate into the flowsheet once activated.
+Completes handoff communication and verifies/updates Phase II/PostProcedure orders.
+Initiates the Phase II/PostProcedure portion of the planned Multi-Phase PowerPlan.
+Activates and charts flowsheet sections based on facility requirements.
+Completes any remaining orders.
+
+3. Recovery & Discharge Readiness
+Decision: Has the patient met discharge criteria per policy?
+If not yet: nurse continues appropriate interventions/monitoring until criteria are met.
+Once met: charts remaining flowsheet sections, including a discharge monitoring scores.
+Charts the "Ready for PostOp Discharge" time.
+The patient's location updates in the system; see the Discharge - Home workflow for the actual departure process.
+
+4. Chart Closeout
+Discontinues Phase II/PostProcedure orders.
+Disassociates the monitor from the patient's chart.
+Discontinues IV access and totals intake & output (I&O).
+Charts the "Discharge from PostOp" time and finalizes the Phase II/PostProcedure Record.
+System updates the Perioperative Tracking Board and posts the record to Charge Review (linked to the Chart Review workflow).
+

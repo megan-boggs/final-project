@@ -1,0 +1,35 @@
+Emergency Medicine - Discharge Process
+
+ED/UC Provider
+Patient needs to be discharged from the ED/UC.
+Navigates to the Provider Discharge/Admit page.
+Adds Discharge Diagnosis, Patient Education, and Follow Up.
+Completes any other pertinent documentation (e.g., Assessment and Plan).
+Places the "Discharge Patient" order.
+Decision: Was a diagnosis entered before placing the order?
+If no, system displays a "Diagnosis Missing" pop-up. Select "Enter dx" to complete the form, if needed. 
+Decision: Did the Patient leave without being seen?
+If no, Provider selects the diagnosis via the blue plus sign, searches and selects it, confirms, then signs the form.
+If yes, the patient left without being seen, Provider selects "Yes" under "Patient left without being seen."
+Sign the "Discharge Patient" order.
+Decision: Has a professional E&M order been placed for the encounter?
+If no, A "Missing Professional E&M Order" pop-up appears; provider selects the applicable E&M code and signs the order.
+System updates the status column to show the Patient as pending Discharge.
+
+ED/UC Nurse
+Reviews the Patient's disposition status.
+Right-clicks the Patient and selects "Discharge Page."
+Decision: Are there incomplete actions for the provider?
+If yes, documents IV Stop Times (a hard-stop requirement).
+Selects "Disposition Documentation," then "ED/UC Disposition Documentation" from the dropdown.
+Completes all required fields and signs the form.
+Creates the "ED/UC Discharge Instructions" note.
+Selects Sign/Submit.
+Selects Sign & Print, which opens the Medical Record Request window.
+Selects the "ED/UC Patient Discharge Instructions" template and "Patient/Representative" as the purpose, confirms the printer, and sends.
+Under "End Visit," selects "Discharge/Transfer to Outside Facility."
+Decision: Is the Patient missing a discharge diagnosis, or NOT marked Left Without Being Seen (LWBS)/Care Not Rendered (CNR) and should be LWBS/ CNR?
+If yes (missing/not marked), a pop-up blocks further nurse steps; nurse notifies the provider to add the diagnosis, mark LWBS, or mark CNR.
+If no (completed provider documentation), the Discharge/Transfer Registration Conversation populates.
+Documents the Patient's final disposition and discharge date/time, then selects Save and Close.
+System removes the patient from the "All Beds" tab and adds them to the "Check-Out" tab.

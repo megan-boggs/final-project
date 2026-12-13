@@ -1,0 +1,54 @@
+Perioperative – Postoperative Transfer
+
+1. Surgeon / Anesthesia Provider
+Determines the appropriate postoperative level of care.
+Places the appropriate admission or transfer orders.
+Identifies any special monitoring or treatment requirements.
+Communicates patient-specific care needs to the receiving unit.
+Completes required postoperative documentation.
+
+2. Bed Control / Registration
+Receives the admission or transfer request.
+Reviews bed availability and the patient's requested level of care.
+Coordinates with the receiving unit.
+Assigns the appropriate patient location in Capacity Management.
+Updates the bed assignment in the EHR according to facility workflow.
+Decision: Is the receiving bed available and appropriate for the patient's care requirements?
+If yes, confirms the bed assignment and notifies the sending unit.
+If no, coordinates an alternative bed assignment or temporary placement according to facility policy.
+
+3. PACU / Perioperative Nurse (RN)
+Reviews the active transfer orders.
+Confirms the receiving location and bed assignment.
+Completes the required nursing assessment before transfer.
+Reviews medications, IV access, drains, lines, and outstanding orders.
+Completes the nursing handoff documentation.
+Communicates the patient's condition, procedure performed, and ongoing care requirements to the receiving Nurse.
+Documents transfer readiness.
+
+4. Receiving Unit Nurse (RN)
+Reviews the patient's clinical information and transfer orders.
+Confirms readiness to receive the patient.
+Receives the clinical handoff from the sending Nurse.
+Confirms the patient assignment and applicable bed information.
+Prepares the receiving environment for patient arrival.
+
+5. Transporter / Nursing Personnel
+Receives the patient transport request.
+Confirms the destination with the sending unit.
+Transports the patient using the appropriate equipment and personnel.
+Communicates arrival to the receiving unit.
+
+6. Receiving Unit Nurse (RN)
+Receives the patient onto the unit.
+Verifies patient identity.
+Completes the receiving assessment.
+Confirms the patient has arrived at the assigned location.
+Completes the bed transfer in Capacity Management, according to facility workflow.
+Reviews active orders and initiates any required postoperative care activities.
+
+7. Perioperative Nurse / Receiving Nurse
+Confirms the transfer documentation is complete.
+Ensures outstanding orders and clinical concerns have been communicated.
+Updates the patient's location and encounter status in the EHR, as applicable.
+Resolves any discrepancies between the assigned bed and actual patient location.

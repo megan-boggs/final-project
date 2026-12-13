@@ -1,0 +1,48 @@
+Emergency Medicine – Code Blue
+
+1. Emergency Department Provider / Designated Team Lead
+Initiates the designated emergency event documentation workflow.
+Identifies the appropriate encounter documentation section.
+Coordinates assignment of documentation responsibilities.
+Reviews applicable event documentation.
+Completes the required Provider record.
+Coordinates documentation completion with the Emergency Department team.
+
+2. Emergency Department Nurse (RN)
+Opens the appropriate Emergency Department encounter.
+Confirms patient and encounter identification.
+Accesses the designated event documentation section.
+Completes applicable nursing documentation.
+Records required event-related information in the appropriate EHR fields.
+Updates assigned documentation tasks.
+Communicates outstanding documentation requirements to the designated Team Lead.
+
+3. Emergency Department Technician
+Assists with designated documentation support activities.
+Records applicable assigned observations or workflow information.
+Routes documentation to the appropriate EHR section.
+Communicates completion of assigned tasks to the Nurse.
+
+4. Respiratory Therapy / Ancillary Team
+Completes assigned event-related documentation.
+Records applicable department-specific information.
+Updates designated documentation fields.
+Communicates completion of assigned documentation to the Emergency Department Nurse.
+
+5. Emergency Department Provider
+Reviews available event documentation.
+Completes applicable Provider notes.
+Reviews associated orders and documentation.
+Identifies outstanding documentation requirements.
+Completes required encounter updates.
+
+6. Emergency Department Charge Nurse
+Reviews the event documentation status.
+Coordinates outstanding documentation assignments.
+Confirms applicable team documentation has been routed.
+Updates the designated event tracking status.
+
+7. Emergency Department Provider / Nurse
+Decision: Has all assigned event documentation been completed?
+If yes: The event documentation proceeds to the designated review and finalization workflow.
+If no: Outstanding documentation is identified and routed to the responsible department or team member.

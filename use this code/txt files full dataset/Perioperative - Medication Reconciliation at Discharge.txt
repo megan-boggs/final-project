@@ -1,0 +1,40 @@
+Perioperative – Medication Reconciliation at Discharge
+
+1. Provider / Surgeon
+Reviews the patient's medication history and active medication list.
+Determines which medications should be continued, discontinued, modified, or newly prescribed.
+Places appropriate discharge medication orders.
+Reviews medication-related considerations and potential interactions.
+Completes medication reconciliation in the designated EHR section.
+Documents any special medication instructions.
+
+2. Pharmacist
+Reviews discharge medication orders when pharmacy review is required.
+Identifies medication discrepancies or potential safety concerns.
+Coordinates clarification with the ordering Provider.
+Completes applicable medication reconciliation activities.
+Provides medication counseling or recommendations as appropriate.
+
+3. Perioperative / PACU Nurse (RN)
+Reviews the medication reconciliation status.
+Confirms discharge medication orders are available.
+Identifies discrepancies between the medication list and discharge instructions.
+Communicates unresolved medication concerns to the Provider or Pharmacist.
+Documents medication education provided to the patient.
+
+4. Provider / Pharmacist
+Decision: Are all discharge medication orders complete and reconciled?
+If yes, proceeds with final discharge documentation.
+If no, resolves outstanding discrepancies and updates the medication list or orders.
+
+5. Perioperative Nurse (RN)
+Reviews medication instructions with the patient or responsible representative.
+Provides education regarding medication changes, new prescriptions, and discontinued medications.
+Confirms the patient understands the discharge medication plan.
+Documents education and any identified concerns.
+Ensures applicable prescriptions are routed to the designated pharmacy.
+
+6. Provider
+Completes and signs required discharge medication reconciliation documentation.
+Confirms the final medication list is available in the discharge documentation.
+Completes any outstanding medication orders.

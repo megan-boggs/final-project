@@ -1,0 +1,51 @@
+Emergency Medicine – Social Work and Case Management Consultation
+
+1. Emergency Department Provider
+Identifies the need for Social Work or Case Management involvement.
+Places the applicable Consult order.
+Documents the reason for consultation.
+Notifies the assigned Emergency Department Nurse.
+Updates the consultation status in the EHR.
+
+2. Emergency Department Nurse (RN)
+Reviews the Consult order.
+Confirms the order is associated with the correct encounter.
+Coordinates communication with Social Work or Case Management.
+Reviews outstanding documentation.
+Updates the Tracking Board consultation status.
+Notifies the Provider when the consultation is available for review.
+
+3. Social Worker
+Receives the consultation request.
+Reviews available Emergency Department documentation.
+Completes the designated Social Work assessment.
+Documents applicable resources, coordination activities, and recommendations.
+Communicates relevant findings to the Emergency Department Provider.
+Updates the consultation status.
+
+4. Case Manager
+Receives applicable Case Management requests.
+Reviews available encounter documentation.
+Coordinates designated placement or resource-related workflow activities.
+Documents applicable coordination efforts.
+Updates the EHR with the current coordination status.
+Communicates outstanding placement requirements to the Emergency Department Team.
+
+5. Emergency Department Provider
+Reviews Social Work and Case Management documentation.
+Determines whether additional consultation or coordination is needed.
+Updates the encounter plan.
+Documents the disposition decision.
+Communicates outstanding activities to the assigned Nurse.
+
+6. Emergency Department Nurse (RN)
+Reviews updated Provider documentation.
+Confirms consultation documentation is available.
+Coordinates applicable discharge, admission, or transfer workflow activities.
+Updates the Tracking Board status.
+Completes the appropriate handoff documentation.
+
+7. Emergency Department Provider / Social Worker / Case Manager
+Decision: Have the requested coordination activities been completed?
+If yes: The consultation is marked complete and the encounter proceeds to the next workflow.
+If no: Outstanding coordination activities remain assigned to the responsible team member.

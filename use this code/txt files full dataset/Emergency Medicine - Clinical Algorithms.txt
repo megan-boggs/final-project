@@ -1,0 +1,11 @@
+Emergency Medicine - Clinical Algorithms
+This describes how an ED/UC Nurse initiates nursing-driven standing orders ("Clinical Algorithms") for a patient. 
+
+ED/UC Nurse
+The Patient meets qualifications, and local site policy supports use of standing orders/ Clinical Algorithms.
+Right-click on the Patient's name and select "Nursing Quick Orders."
+Selects the appropriate Clinical Algorithm under the "ED/UC Clinical Algorithms" folder based on the patient's presenting symptoms and/or diagnosis.
+Selects Order Checkout and either Signs or Modifies the order details.
+Enters "Provider of the Day" or the appropriate provider, per local facility determination.
+Selects "Per Clinical Algorithm" under Communication Type and selects OK.
+Selects "Orders for Signature" and Sign.

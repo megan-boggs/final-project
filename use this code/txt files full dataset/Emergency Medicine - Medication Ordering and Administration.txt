@@ -1,0 +1,46 @@
+Emergency Medicine – Medication Ordering and Administration
+
+1. Emergency Department Provider
+Determines the patient's medication requirements within the fictional encounter.
+Reviews available medication and allergy information.
+Places medication orders in the appropriate Emergency Department encounter.
+Specifies medication details and required administration instructions.
+Reviews medication-related considerations.
+Modifies or discontinues orders when appropriate.
+
+2. Pharmacy
+Receives applicable medication orders.
+Reviews orders according to the fictional pharmacy verification workflow.
+Identifies medication order discrepancies.
+Communicates applicable discrepancies to the ordering Provider.
+Coordinates medication availability with the Emergency Department team.
+
+3. Emergency Department Nurse (RN)
+Reviews active medication orders.
+Verifies applicable patient and medication information.
+Confirms the order is associated with the correct encounter.
+Performs designated medication verification documentation.
+Administers medications within the fictional workflow.
+Documents administration in the designated EHR Medication Administration Record (MAR).
+Records applicable administration details.
+
+4. Emergency Department Nurse / Provider
+Reviews applicable medication administration documentation.
+Monitors and documents relevant patient response information.
+Communicates medication-related concerns to the responsible Provider.
+Updates medication documentation when administration is delayed, omitted, or modified.
+Decision: Was the medication administered as ordered?
+If yes: Nurse documents administration in the MAR.
+If no: Nurse documents the applicable reason and communicates the discrepancy to the Provider.
+
+5. Emergency Department Provider
+Reviews medication-related concerns.
+Determines whether additional orders or documentation are required.
+Updates medication orders as appropriate.
+Addresses outstanding medication-related workflow tasks.
+
+6. Emergency Department Nurse (RN)
+Reviews the MAR for completeness.
+Confirms applicable medication documentation is associated with the encounter.
+Communicates relevant medication information during handoff or disposition.
+Ensures outstanding medication orders are addressed within the fictional workflow.

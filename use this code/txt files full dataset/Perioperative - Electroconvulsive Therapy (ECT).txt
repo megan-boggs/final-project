@@ -1,0 +1,68 @@
+Perioperative – Electroconvulsive Therapy (ECT)
+
+1. Ordering Provider / Psychiatrist
+Determines the patient is appropriate for ECT.
+Places the appropriate ECT procedure order.
+Documents the clinical indication and treatment plan.
+Obtains and documents informed consent according to facility policy.
+Enters the treatment frequency and any applicable scheduling instructions.
+Coordinates with the Perioperative Team regarding the planned treatment.
+
+2. Scheduling / Registration
+Receives the ECT scheduling request.
+Coordinates the appointment with the ECT Team and Perioperative Department.
+Confirms the patient is scheduled in the appropriate procedural location.
+Verifies the encounter is created or associated with the correct patient visit.
+Coordinates any required pre-procedure registration activities.
+
+3. Preoperative Nurse (RN)
+Reviews the ECT order and available pre-procedure documentation.
+Verifies patient identity and confirms the planned procedure.
+Reviews consent documentation for completeness.
+Completes the required pre-procedure nursing assessment.
+Reviews allergies, medication reconciliation, and relevant medical history.
+Confirms required laboratory results and diagnostic testing are available, as ordered.
+Documents pre-procedure readiness in the designated EHR documentation section.
+
+Decision: Is the patient ready to proceed with ECT?
+If yes, completes the pre-procedure handoff to the Anesthesia and ECT Providers.
+If no, notifies the appropriate Provider and coordinates resolution of outstanding concerns before proceeding.
+
+4. Anesthesia Provider
+Reviews the patient's medical history, medications, allergies, and pre-procedure assessment.
+Completes the anesthesia evaluation.
+Places the appropriate anesthesia orders.
+Confirms the patient is appropriate to proceed from an anesthesia perspective.
+Documents anesthesia care in the designated EHR section.
+
+5. ECT Provider / Psychiatrist
+Confirms the patient and planned treatment.
+Reviews the treatment plan and any applicable pre-procedure requirements.
+Performs the ECT procedure according to the approved clinical protocol.
+Documents treatment details, relevant observations, and patient response.
+Enters any additional orders or follow-up instructions.
+
+6. Perioperative Nurse / Anesthesia Provider
+Coordinates patient monitoring and care throughout the procedure.
+Documents medications administered and relevant procedural information.
+Completes the required intra-procedure documentation.
+Communicates any unexpected events or concerns to the responsible Provider.
+
+7. Post-Anesthesia Care Unit (PACU) Nurse
+Receives the patient from the procedural team.
+Completes the handoff with the Anesthesia Provider and ECT Team.
+Performs the required post-anesthesia assessment and monitoring.
+Documents recovery status and any interventions.
+Reviews applicable post-procedure orders and discharge criteria.
+
+8. ECT Provider / Anesthesia Provider
+Evaluates the patient's recovery and determines readiness for discharge or additional monitoring.
+Completes the required post-procedure documentation.
+Enters follow-up instructions and any additional orders.
+Communicates any ongoing care requirements to the receiving personnel.
+
+9. PACU Nurse / Discharging Personnel
+Reviews discharge instructions with the patient and responsible escort, as applicable.
+Completes the required discharge documentation.
+Coordinates transportation or transfer to the designated disposition location.
+Ensures the patient is discharged or transferred in the EHR according to the applicable encounter workflow.

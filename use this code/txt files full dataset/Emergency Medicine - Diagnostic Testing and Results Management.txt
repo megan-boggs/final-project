@@ -1,0 +1,45 @@
+Emergency Medicine – Diagnostic Testing and Results Management
+
+1. Emergency Department Provider
+Determines whether diagnostic testing is needed.
+Places applicable diagnostic orders in the Emergency Department encounter.
+Specifies the requested test and associated order details.
+Reviews the order status and available results.
+Updates the encounter documentation based on the results review.
+Communicates applicable follow-up activities to the assigned nurse.
+
+2. Emergency Department Nurse (RN)
+Reviews active diagnostic orders.
+Confirms that orders are associated with the correct patient encounter.
+Coordinates testing activities with the appropriate department.
+Updates the order status according to the fictional EHR workflow.
+Monitors the Tracking Board for outstanding diagnostic activities.
+Notifies the Provider when results become available.
+
+3. Laboratory / Diagnostic Imaging Department
+Receives applicable diagnostic orders.
+Reviews the order information.
+Completes the assigned testing workflow.
+Documents applicable testing status and completion information.
+Makes results available in the designated EHR results section.
+Communicates applicable workflow exceptions to the Emergency Department team.
+
+4. Emergency Department Provider
+Reviews completed diagnostic results.
+Documents results review in the encounter.
+Determines whether additional diagnostic orders or follow-up activities are needed.
+Updates the patient care plan.
+Communicates the results review and next steps to the assigned nurse.
+
+
+5. Emergency Department Nurse (RN)
+Reviews updated Provider documentation.
+Confirms applicable diagnostic orders have reached the appropriate workflow status.
+Coordinates any additional testing activities.
+Documents applicable patient communication and workflow completion.
+
+6. Emergency Department Provider / Nurse
+Decision: Are additional diagnostic tests required?
+If yes: Provider enters additional orders, and the Nurse coordinates the next testing workflow.
+If no: Provider completes the results review and updates the encounter plan.
+- Confirms outstanding diagnostic activities are addressed before the next encounter transition.

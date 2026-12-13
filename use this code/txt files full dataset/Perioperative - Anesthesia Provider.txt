@@ -1,0 +1,38 @@
+Perioperative - Anesthesia Provider
+
+Purpose: Defines the anesthesia provider's role across every phase of perioperative care — PAT consult, pre-op evaluation, intraoperative anesthesia management, and post-anesthesia recovery — including all documentation checkpoints in the Anesthesia Module.
+
+1. PAT / Consult (Pre-Admission Testing)
+Triggered when an anesthesia consult is requested.
+Anesthesia Provider reviews the patient's chart and performs an assessment.
+Decision: Can the surgery/procedure be performed?
+If there's a concern, the anesthesia provider considers whether intervention is possible — ordering additional consults/diagnostics, or cancelling the case per policy (routed to the linked Case Cancel/Reschedule workflow).
+If cleared for surgery, the anesthesia provider charts and signs the PreAnesthesia Evaluation.
+
+2. PreOperative / PreProcedure
+Anesthesia Provider reviews the chart and reassesses the veteran, factoring in whether the pre-op nurse flagged any concerns.
+Decision: Can the surgery proceed?
+If there's a concern, the anesthesia provider considers whether intervention is possible — ordering additional consults/diagnostics, or cancelling the case per policy (routed to the linked Case Cancel/Reschedule workflow).
+If cleared for surgery, the anesthesia provider charts and signs the PreAnesthesia Evaluation.
+Charts/signs the PreAnesthesia Evaluation, including a consent discussion of anesthesia-specific risks.
+Orders the anesthesia orderset if needed, and obtains/reviews signed consent.
+Decision: Is a pre-op nerve block needed? If so, the provider logs into the Anesthesia Module, opens the record (via scan or manual selection), associates devices, charts the start time and continuing medications, completes a "Time Out," and documents the block procedure before logging out and accompanying the patient to the OR.
+
+3. IntraOperative / IntraProcedure: How to chart anesthesia during a case
+Log in, open the record (scan or manual), associate devices, chart "Anesthesia Provider Start Time," carry forward continuing medications/infusions.
+Run the appropriate Macro for the case, chart "In Room Time" and "Anesthesia Start Time."
+Decision: Is a block needed intraoperatively? If so, complete a "Surgical Time Out" and chart block details.
+Position/prep the patient, participate in the Time Out, chart "Surgery Start Time."
+Medications are manually charted either via scanning or the "To Do" list.
+Decision: Does the patient need a blood transfusion?
+If emergent transfusion: routes to the Emergent Blood Product Administration workflow.
+If routine transfusion: routes to the standard Blood Product Administration workflow.
+Chart "Surgery Stop Time," finish remaining "To Do" actions, and chart "Out Room"/"Anesthesia Stop" times.
+Finalized anesthesia record in the OR:
+Chart "Transport," finalize the record, address infusion totals, chart "Anesthesia Provider Stop Time," and resolve any documentation deficiency alerts (note: time discrepancies between anesthesia and nursing records default to anesthesia's documented time).
+Anesthesia provider accompanies the patient to the next level of care with a handoff communication.
+
+4. Next Level of Care
+Decision: Are additional orders/medications needed? If so, added via ordersets.
+Anesthesia Provider charts and signs the PostAnesthesia Evaluation.
+Finally, chart and sign the Discharge Note — closing out the anesthesia episode.

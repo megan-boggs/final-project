@@ -1,0 +1,49 @@
+Emergency Department – Blood Product Ordering and Administration
+
+1. Emergency Department Provider
+Determines whether a blood product order is required within the fictional encounter.
+Reviews available patient and encounter information.
+Places the applicable order in the Emergency Department encounter.
+Specifies the required order information.
+Completes applicable Provider documentation.
+Communicates the order to the Emergency Department Nurse.
+
+2. Blood Bank / Transfusion Services
+Receives the applicable order.
+Reviews the associated order information.
+Completes designated order verification and processing documentation.
+Updates product availability and order status in the designated system.
+Communicates applicable workflow discrepancies to the ordering Provider and Emergency Department team.
+Documents applicable product-related status information.
+
+3. Emergency Department Nurse (RN)
+Reviews the active order.
+Confirms the order is associated with the correct patient encounter.
+Reviews applicable documentation and order status.
+Coordinates with the Blood Bank regarding outstanding workflow requirements.
+Completes assigned nursing documentation.
+Updates the designated transfusion tracking fields.
+
+4. Blood Bank / Emergency Department Nurse
+Decision: Is the requested blood product workflow complete?
+If yes: The product status is updated and communicated to the Emergency Department team.
+If no: Outstanding order or processing requirements are communicated to the responsible team members.
+
+5. Emergency Department Nurse (RN)
+Completes the designated administration documentation within the fictional workflow.
+Records applicable administration status and associated documentation.
+Documents relevant monitoring and observation information.
+Communicates applicable workflow concerns to the Provider.
+Updates the associated MAR and encounter documentation.
+
+6. Emergency Department Provider
+Reviews applicable administration documentation.
+Reviews associated encounter information.
+Completes required Provider documentation.
+Determines whether additional orders or follow-up documentation are required.
+
+7. Emergency Department Nurse (RN)
+Reviews applicable MAR entries.
+Confirms documentation is associated with the appropriate encounter.
+Updates outstanding task statuses.
+Communicates relevant information during handoff or disposition.

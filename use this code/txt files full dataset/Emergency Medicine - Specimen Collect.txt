@@ -1,0 +1,22 @@
+Emergency Medicine - Specimen Collect
+
+ED/UC Provider
+Order labs through the ADD ORDER window.
+Place specimen collection/ lab order as "Nurse Collect."
+NOTE: All ED/UC labs default to "Nurse Collect"; the end-user must manually select "No" if a Laboratory Technician should collect the specimen instead.
+System makes results available for review in LaunchPoint (if the patient is still in the department) or via Results Callback (if discharged).
+
+ED/UC Nurse/UAP
+System populates with a Specimen Collection task in the Nurse Activities column on LaunchPoint.
+Clicks the numbered icon in Nurse Activities, selects the labs to collect, and selects "Document."
+Specimen Collection window opens.
+Scans the Patient's wristband.
+Clicks the printer icon to print specimen labels and/or requisitions.
+Reviews specimen details and container information.
+Collects the specimen(s) per policy. 
+Places the label on the specimen container.
+Scans the specimen container label(s).
+System displays a checkmark next to the collected lab.
+Selects Sign.
+Sends the specimen(s) to the lab.
+

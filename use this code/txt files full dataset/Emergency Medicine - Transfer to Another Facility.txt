@@ -1,0 +1,60 @@
+Emergency Medicine – Transfer to Another Facility
+
+1. Emergency Department Provider
+Determines that the patient's encounter will require transfer to another facility.
+Documents the transfer decision and associated rationale.
+Identifies the intended receiving facility.
+Places the applicable Transfer order.
+Completes required transfer documentation.
+Coordinates the receiving Provider communication.
+Updates the patient disposition and Tracking Board status.
+
+2. Transfer Center / Bed Management
+Receives the transfer request.
+Reviews the requested receiving facility information.
+Coordinates communication with the receiving facility.
+Documents applicable transfer coordination activities.
+Records the receiving facility's response.
+Updates the transfer status in the designated EHR section.
+Notifies the Emergency Department team when transfer arrangements are documented.
+
+3. Receiving Facility / Receiving Provider
+Receives the transfer request.
+Reviews available transfer documentation.
+Confirms acceptance through the designated communication workflow.
+Identifies applicable receiving department or destination information.
+Communicates acceptance status to the Transfer Center.
+Coordinates receiving handoff requirements.
+
+4. Emergency Department Nurse (RN)
+Reviews the Transfer order.
+Confirms applicable transfer documentation is available.
+Reviews medication reconciliation and transfer-related orders.
+Completes the designated transfer checklist.
+Prepares the patient record for handoff.
+Documents applicable communication with the receiving facility.
+Updates the patient's transfer status on the Tracking Board.
+
+5. Transportation / Transfer Coordination Team
+Receives the documented transfer request.
+Coordinates the transportation workflow.
+Records applicable transportation arrangements.
+Communicates transportation status to the Emergency Department Nurse.
+Updates the designated transfer tracking field.
+
+6. Emergency Department Nurse (RN)
+Confirms the receiving facility information is documented.
+Completes the designated patient handoff.
+Provides the receiving team with applicable encounter documentation.
+Documents patient departure information.
+Updates the patient location and transfer status.
+
+7. Emergency Department Provider
+Completes remaining transfer-related Provider documentation.
+Reviews the encounter disposition.
+Confirms applicable transfer documentation is routed appropriately.
+
+8. Emergency Department Nurse / Transfer Center
+Decision: Has the receiving facility accepted the transfer?
+If yes: Transfer arrangements proceed through the designated coordination workflow.
+If no: Transfer Center communicates the outstanding placement issue to the Emergency Department Provider and coordinates further disposition documentation.

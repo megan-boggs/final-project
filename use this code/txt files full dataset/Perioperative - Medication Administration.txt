@@ -1,0 +1,47 @@
+Perioperative – Medication Administration
+
+1. Provider / Anesthesia Provider
+Determines the patient's perioperative medication requirements.
+Reviews current medications, allergies, and relevant clinical information.
+Places medication orders in the appropriate EHR encounter.
+Specifies the medication, dose, route, frequency, and other required administration instructions.
+Reviews any medication-related considerations or contraindications.
+Discontinues or modifies orders when clinically appropriate.
+
+2. Pharmacy
+Receives applicable medication orders.
+Reviews orders according to pharmacy verification requirements.
+Resolves medication order discrepancies with the ordering Provider.
+Prepares and dispenses medications according to facility workflow.
+Coordinates medication availability with the Perioperative Team.
+
+3. Perioperative Nurse (RN)
+Reviews active medication orders.
+Verifies allergies and applicable medication safety information.
+Confirms the medication is appropriate for the patient and encounter.
+Performs required medication verification checks.
+Administers medications within nursing scope and according to facility policy.
+Documents medication administration in the designated EHR medication administration record (MAR).
+Records applicable administration details, including dose, route, and administration time.
+
+4. Perioperative Nurse / Anesthesia Provider
+Monitors the patient's response to administered medications.
+Documents relevant assessments and responses.
+Communicates unexpected medication effects to the responsible Provider.
+Updates medication documentation when administration is delayed, omitted, or otherwise modified.
+
+Decision: Was the medication administered as ordered?
+If yes, documents administration in the MAR.
+If no, documents the reason for non-administration or modification and notifies the ordering Provider when indicated.
+
+5. Provider / Perioperative Nurse
+Reviews medication-related concerns.
+Determines whether additional orders or interventions are necessary.
+Completes any required medication event documentation.
+Ensures outstanding medication orders are appropriately addressed.
+
+6. Perioperative Nurse (RN)
+Reviews the MAR for completeness before patient transfer.
+Confirms medications administered during the encounter are documented.
+Communicates relevant medication information during handoff.
+Ensures outstanding medication orders are addressed according to facility workflow.
